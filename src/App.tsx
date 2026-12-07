@@ -4,8 +4,10 @@ import { useQuery } from '@tanstack/react-query';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import swal from 'sweetalert';
 
-// Token Spotify temporaire
-const apiToken: string = 'update-me';
+// Token Spotify temporaire (`pnpm dev:mock` utilise le faux serveur, sans token)
+const apiToken = import.meta.env.VITE_SPOTIFY_TOKEN ?? '';
+const apiUrl =
+  import.meta.env.VITE_SPOTIFY_API_URL ?? 'https://api.spotify.com/v1';
 
 type SpotifyTrack = {
   id: string;
@@ -28,15 +30,12 @@ const NUMBER_OF_CHOICES = 3;
 const fetchTracks = async (): Promise<SpotifyTrack[]> => {
   if (!apiToken) {
     throw new Error(
-      'Aucun token Spotify : ajoute VITE_SPOTIFY_TOKEN dans .env.local puis relance `npm run dev`.',
+      'Aucun token Spotify : ajoute VITE_SPOTIFY_TOKEN dans .env.local puis relance `pnpm dev` (ou `pnpm dev:mock` sans compte Premium).',
     );
   }
-  const response = await fetch(
-    'https://api.spotify.com/v1/me/tracks?limit=50',
-    {
-      headers: { Authorization: 'Bearer ' + apiToken },
-    },
-  );
+  const response = await fetch(`${apiUrl}/me/tracks?limit=50`, {
+    headers: { Authorization: 'Bearer ' + apiToken },
+  });
 
   if (response.status === 401) {
     throw new Error(
