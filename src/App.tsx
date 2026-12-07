@@ -3,21 +3,12 @@ import './App.css';
 import { useQuery } from '@tanstack/react-query';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import swal from 'sweetalert';
+import { getUsersSavedTracks } from './lib/spotify/orval/api/tracks/tracks';
+import type { TrackObject } from './lib/spotify/orval/model';
 
-// Token Spotify temporaire (`pnpm dev:mock` utilise le faux serveur, sans token)
-const apiToken = import.meta.env.VITE_SPOTIFY_TOKEN ?? '';
-const apiUrl =
-  import.meta.env.VITE_SPOTIFY_API_URL ?? 'https://api.spotify.com/v1';
-
-type SpotifyTrack = {
-  id: string;
-  name: string;
-  artists: { name: string }[];
-  album: { images: { url: string }[] };
-  external_ids?: { isrc?: string };
-};
-
-type SavedTrack = { track: SpotifyTrack | null };
+// Dans la spec OpenAPI tous les champs sont optionnels : on ne garde que les
+// morceaux qui ont un identifiant et un titre
+type SpotifyTrack = TrackObject & { id: string; name: string };
 
 type Round = {
   answer: SpotifyTrack;
@@ -27,29 +18,14 @@ type Round = {
 
 const NUMBER_OF_CHOICES = 3;
 
+// Client généré par Orval (pnpm generate-spotify-client:orval) ; l'URL de base,
+// le token et les erreurs sont gérés par src/lib/spotify/spotifyFetch.ts
 const fetchTracks = async (): Promise<SpotifyTrack[]> => {
-  if (!apiToken) {
-    throw new Error(
-      'Aucun token Spotify : ajoute VITE_SPOTIFY_TOKEN dans .env.local puis relance `pnpm dev` (ou `pnpm dev:mock` sans compte Premium).',
-    );
-  }
-  const response = await fetch(`${apiUrl}/me/tracks?limit=50`, {
-    headers: { Authorization: 'Bearer ' + apiToken },
-  });
-
-  if (response.status === 401) {
-    throw new Error(
-      'Token Spotify expiré ou invalide : génères-en un nouveau.',
-    );
-  }
-  if (!response.ok) {
-    throw new Error(`Fetching tracks failed with status ${response.status}`);
-  }
-  const data = (await response.json()) as { items: SavedTrack[] };
+  const data = await getUsersSavedTracks({ limit: 50 });
 
   return data.items
     .map(item => item.track)
-    .filter((track): track is SpotifyTrack => Boolean(track?.id));
+    .filter((track): track is SpotifyTrack => Boolean(track?.id && track.name));
 };
 
 // Spotify ne fournit plus de preview_url : on récupère l'extrait de 30 s sur Deezer
@@ -89,7 +65,7 @@ const getDeezerPreview = async (
     }
 
     // 2. Recherche texte en secours
-    const artist = track.artists[0]?.name ?? '';
+    const artist = track.artists?.[0]?.name ?? '';
     const title = track.name.replace(/\s*[-(].*$/, ''); // retire " - Remastered", "(feat. ...)"
     const bySearch = await deezerGet(
       `/search?q=${encodeURIComponent(`artist:"${artist}" track:"${title}"`)}`,
@@ -129,7 +105,7 @@ const buildRound = async (tracks: SpotifyTrack[]): Promise<Round | null> => {
 
 const AlbumCover = ({ track }: { track: SpotifyTrack }) => (
   <img
-    src={track.album.images?.[0]?.url ?? ''}
+    src={track.album?.images[0]?.url ?? ''}
     alt={`Pochette de ${track.name}`}
     style={{ width: 200, height: 200 }}
   />
@@ -196,7 +172,7 @@ const App = () => {
     const isRight = track.id === round.answer.id;
     setScore(s => ({ good: s.good + (isRight ? 1 : 0), total: s.total + 1 }));
 
-    const artist = round.answer.artists.map(a => a.name).join(', ');
+    const artist = (round.answer.artists ?? []).map(a => a.name).join(', ');
     await swal(
       isRight ? 'Bravo !' : 'Dommage !',
       isRight
