@@ -8,9 +8,11 @@
   },
   "scripts": {
     "dev": "vite",
+    "dev:mock": "vite --mode mock",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "generate-spotify-client": "node ./scripts/generate-spotify-client.js"
+    "generate-spotify-client": "node ./scripts/generate-spotify-client.js",
+    "generate-spotify-client:orval": "orval"
   },
   "dependencies": {
     "@tanstack/react-query": "^4.28.0",
@@ -21,11 +23,14 @@
     "swr": "^2.2.4"
   },
   "devDependencies": {
+    "@types/node": "^24.19.4",
     "@types/react": "^18.0.27",
     "@types/react-dom": "^18.0.10",
     "@vitejs/plugin-react": "^3.1.0",
+    "orval": "^8.52.0",
     "prettier": "^2.8.4",
     "typescript": "^4.9.3",
     "vite": "^4.1.0"
-  }
+  },
+  "packageManager": "pnpm@11.18.0+sha512.33d83c77da82f49fba836925c6f1b841181ec3132b670639bd012f7075f5c7cf634c5f870147c19aae7478fac01df09d8892e880454896edd23ee9b33757563c"
 }

@@ -1,0 +1,759 @@
+[
+  {
+    "added_at": "2026-11-01T12:00:00Z",
+    "track": {
+      "id": "Nikkr2YXXVCyDRwFegpP9K",
+      "name": "Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers)",
+      "type": "track",
+      "uri": "spotify:track:Nikkr2YXXVCyDRwFegpP9K",
+      "href": "https://api.spotify.com/v1/tracks/Nikkr2YXXVCyDRwFegpP9K",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/Nikkr2YXXVCyDRwFegpP9K"
+      },
+      "artists": [
+        {
+          "id": "asJWjWBD2ihse171kLbgbd",
+          "name": "Daft Punk",
+          "type": "artist",
+          "uri": "spotify:artist:asJWjWBD2ihse171kLbgbd",
+          "href": "https://api.spotify.com/v1/artists/asJWjWBD2ihse171kLbgbd",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/asJWjWBD2ihse171kLbgbd"
+          }
+        },
+        {
+          "id": "X0vkXoBDuV3PdtrNhE3jrj",
+          "name": "Pharrell Williams",
+          "type": "artist",
+          "uri": "spotify:artist:X0vkXoBDuV3PdtrNhE3jrj",
+          "href": "https://api.spotify.com/v1/artists/X0vkXoBDuV3PdtrNhE3jrj",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/X0vkXoBDuV3PdtrNhE3jrj"
+          }
+        },
+        {
+          "id": "YQFwtnGdnRmzbqyPlSkjkB",
+          "name": "Nile Rodgers",
+          "type": "artist",
+          "uri": "spotify:artist:YQFwtnGdnRmzbqyPlSkjkB",
+          "href": "https://api.spotify.com/v1/artists/YQFwtnGdnRmzbqyPlSkjkB",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/YQFwtnGdnRmzbqyPlSkjkB"
+          }
+        }
+      ],
+      "album": {
+        "id": "YNrtSOddXs2mFKP3pamgoc",
+        "name": "Get Lucky (Radio Edit - feat. Pharrell Williams and Nile Rodgers)",
+        "type": "album",
+        "uri": "spotify:album:YNrtSOddXs2mFKP3pamgoc",
+        "href": "https://api.spotify.com/v1/albums/YNrtSOddXs2mFKP3pamgoc",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/YNrtSOddXs2mFKP3pamgoc"
+        },
+        "album_type": "album",
+        "release_date": "2013-04-19",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "asJWjWBD2ihse171kLbgbd",
+            "name": "Daft Punk",
+            "type": "artist",
+            "uri": "spotify:artist:asJWjWBD2ihse171kLbgbd",
+            "href": "https://api.spotify.com/v1/artists/asJWjWBD2ihse171kLbgbd",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/asJWjWBD2ihse171kLbgbd"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/bc49adb87758e0c8c4e508a9c5cce85d/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 248000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "USQX91300809"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-03T12:00:00Z",
+    "track": {
+      "id": "eI4LcwzDHAV1H3h8zTwZDD",
+      "name": "Alors on danse (Radio Edit)",
+      "type": "track",
+      "uri": "spotify:track:eI4LcwzDHAV1H3h8zTwZDD",
+      "href": "https://api.spotify.com/v1/tracks/eI4LcwzDHAV1H3h8zTwZDD",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/eI4LcwzDHAV1H3h8zTwZDD"
+      },
+      "artists": [
+        {
+          "id": "TGv85Y47AEaDLanqhgYchg",
+          "name": "Stromae",
+          "type": "artist",
+          "uri": "spotify:artist:TGv85Y47AEaDLanqhgYchg",
+          "href": "https://api.spotify.com/v1/artists/TGv85Y47AEaDLanqhgYchg",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/TGv85Y47AEaDLanqhgYchg"
+          }
+        }
+      ],
+      "album": {
+        "id": "UYvEnvo6LECtOMquasUdJz",
+        "name": "Cheese",
+        "type": "album",
+        "uri": "spotify:album:UYvEnvo6LECtOMquasUdJz",
+        "href": "https://api.spotify.com/v1/albums/UYvEnvo6LECtOMquasUdJz",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/UYvEnvo6LECtOMquasUdJz"
+        },
+        "album_type": "album",
+        "release_date": "2010-06-14",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "TGv85Y47AEaDLanqhgYchg",
+            "name": "Stromae",
+            "type": "artist",
+            "uri": "spotify:artist:TGv85Y47AEaDLanqhgYchg",
+            "href": "https://api.spotify.com/v1/artists/TGv85Y47AEaDLanqhgYchg",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/TGv85Y47AEaDLanqhgYchg"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/43bd78a4753df33da9efc2207c4286ee/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 208000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "FRUM70902424"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-04T12:00:00Z",
+    "track": {
+      "id": "BSXuZP36utBEOpDxZxe2mq",
+      "name": "Billie Jean",
+      "type": "track",
+      "uri": "spotify:track:BSXuZP36utBEOpDxZxe2mq",
+      "href": "https://api.spotify.com/v1/tracks/BSXuZP36utBEOpDxZxe2mq",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/BSXuZP36utBEOpDxZxe2mq"
+      },
+      "artists": [
+        {
+          "id": "Ny2KisjzLGD3t1Ftu6gxVM",
+          "name": "Michael Jackson",
+          "type": "artist",
+          "uri": "spotify:artist:Ny2KisjzLGD3t1Ftu6gxVM",
+          "href": "https://api.spotify.com/v1/artists/Ny2KisjzLGD3t1Ftu6gxVM",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/Ny2KisjzLGD3t1Ftu6gxVM"
+          }
+        }
+      ],
+      "album": {
+        "id": "D2T3Z9MAK73IWlDM45CiI3",
+        "name": "Michael Jackson's This Is It",
+        "type": "album",
+        "uri": "spotify:album:D2T3Z9MAK73IWlDM45CiI3",
+        "href": "https://api.spotify.com/v1/albums/D2T3Z9MAK73IWlDM45CiI3",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/D2T3Z9MAK73IWlDM45CiI3"
+        },
+        "album_type": "album",
+        "release_date": "2009-10-26",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "Ny2KisjzLGD3t1Ftu6gxVM",
+            "name": "Michael Jackson",
+            "type": "artist",
+            "uri": "spotify:artist:Ny2KisjzLGD3t1Ftu6gxVM",
+            "href": "https://api.spotify.com/v1/artists/Ny2KisjzLGD3t1Ftu6gxVM",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/Ny2KisjzLGD3t1Ftu6gxVM"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/a0ad67d1beb761f2cb9f8b60e5bcf07a/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 293000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "USSM19902991"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-05T12:00:00Z",
+    "track": {
+      "id": "aGA5GX4fqF85pwMUta4YXU",
+      "name": "Rolling in the Deep",
+      "type": "track",
+      "uri": "spotify:track:aGA5GX4fqF85pwMUta4YXU",
+      "href": "https://api.spotify.com/v1/tracks/aGA5GX4fqF85pwMUta4YXU",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/aGA5GX4fqF85pwMUta4YXU"
+      },
+      "artists": [
+        {
+          "id": "KlzB9tFY4JYQG55lgCFE7m",
+          "name": "Adele",
+          "type": "artist",
+          "uri": "spotify:artist:KlzB9tFY4JYQG55lgCFE7m",
+          "href": "https://api.spotify.com/v1/artists/KlzB9tFY4JYQG55lgCFE7m",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/KlzB9tFY4JYQG55lgCFE7m"
+          }
+        }
+      ],
+      "album": {
+        "id": "OtkGiPgm67otw3fksy2m2F",
+        "name": "21",
+        "type": "album",
+        "uri": "spotify:album:OtkGiPgm67otw3fksy2m2F",
+        "href": "https://api.spotify.com/v1/albums/OtkGiPgm67otw3fksy2m2F",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/OtkGiPgm67otw3fksy2m2F"
+        },
+        "album_type": "album",
+        "release_date": "2011-01-24",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "KlzB9tFY4JYQG55lgCFE7m",
+            "name": "Adele",
+            "type": "artist",
+            "uri": "spotify:artist:KlzB9tFY4JYQG55lgCFE7m",
+            "href": "https://api.spotify.com/v1/artists/KlzB9tFY4JYQG55lgCFE7m",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/KlzB9tFY4JYQG55lgCFE7m"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/dc1ce848d830ecc93521be5a78350364/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 228000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "GBBKS1000335"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-06T12:00:00Z",
+    "track": {
+      "id": "GAsVUVE4D0WKTvqRrOdjnu",
+      "name": "Smells Like Teen Spirit",
+      "type": "track",
+      "uri": "spotify:track:GAsVUVE4D0WKTvqRrOdjnu",
+      "href": "https://api.spotify.com/v1/tracks/GAsVUVE4D0WKTvqRrOdjnu",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/GAsVUVE4D0WKTvqRrOdjnu"
+      },
+      "artists": [
+        {
+          "id": "gUr8fE8XwgxhvHa6yGarTj",
+          "name": "Nirvana",
+          "type": "artist",
+          "uri": "spotify:artist:gUr8fE8XwgxhvHa6yGarTj",
+          "href": "https://api.spotify.com/v1/artists/gUr8fE8XwgxhvHa6yGarTj",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/gUr8fE8XwgxhvHa6yGarTj"
+          }
+        }
+      ],
+      "album": {
+        "id": "nj6NUBcG18eSsrzilvXVNq",
+        "name": "Nevermind (Remastered)",
+        "type": "album",
+        "uri": "spotify:album:nj6NUBcG18eSsrzilvXVNq",
+        "href": "https://api.spotify.com/v1/albums/nj6NUBcG18eSsrzilvXVNq",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/nj6NUBcG18eSsrzilvXVNq"
+        },
+        "album_type": "album",
+        "release_date": "2011-09-26",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "gUr8fE8XwgxhvHa6yGarTj",
+            "name": "Nirvana",
+            "type": "artist",
+            "uri": "spotify:artist:gUr8fE8XwgxhvHa6yGarTj",
+            "href": "https://api.spotify.com/v1/artists/gUr8fE8XwgxhvHa6yGarTj",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/gUr8fE8XwgxhvHa6yGarTj"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/f0282817b697279e56df13909962a54a/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 301000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "USGF19942501"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-07T12:00:00Z",
+    "track": {
+      "id": "2nnXeoI1bJlA4XsqWsbPUb",
+      "name": "J'ai demandé à la lune",
+      "type": "track",
+      "uri": "spotify:track:2nnXeoI1bJlA4XsqWsbPUb",
+      "href": "https://api.spotify.com/v1/tracks/2nnXeoI1bJlA4XsqWsbPUb",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/2nnXeoI1bJlA4XsqWsbPUb"
+      },
+      "artists": [
+        {
+          "id": "xoycdn4UHPL3bePVSJaS1B",
+          "name": "Indochine",
+          "type": "artist",
+          "uri": "spotify:artist:xoycdn4UHPL3bePVSJaS1B",
+          "href": "https://api.spotify.com/v1/artists/xoycdn4UHPL3bePVSJaS1B",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/xoycdn4UHPL3bePVSJaS1B"
+          }
+        }
+      ],
+      "album": {
+        "id": "vEZzEimMI0njjM81mQ7O4r",
+        "name": "Paradize",
+        "type": "album",
+        "uri": "spotify:album:vEZzEimMI0njjM81mQ7O4r",
+        "href": "https://api.spotify.com/v1/albums/vEZzEimMI0njjM81mQ7O4r",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/vEZzEimMI0njjM81mQ7O4r"
+        },
+        "album_type": "album",
+        "release_date": "2002-02-28",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "xoycdn4UHPL3bePVSJaS1B",
+            "name": "Indochine",
+            "type": "artist",
+            "uri": "spotify:artist:xoycdn4UHPL3bePVSJaS1B",
+            "href": "https://api.spotify.com/v1/artists/xoycdn4UHPL3bePVSJaS1B",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/xoycdn4UHPL3bePVSJaS1B"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/9675b4e3f8831b8dd027b78d97903727/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 209000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "FRZ080104420"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-08T12:00:00Z",
+    "track": {
+      "id": "8XMMI4OsbQDeq8Th9wmhoK",
+      "name": "Blinding Lights",
+      "type": "track",
+      "uri": "spotify:track:8XMMI4OsbQDeq8Th9wmhoK",
+      "href": "https://api.spotify.com/v1/tracks/8XMMI4OsbQDeq8Th9wmhoK",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/8XMMI4OsbQDeq8Th9wmhoK"
+      },
+      "artists": [
+        {
+          "id": "Pl1F8HkmSZmxVMPAvhFjKs",
+          "name": "The Weeknd",
+          "type": "artist",
+          "uri": "spotify:artist:Pl1F8HkmSZmxVMPAvhFjKs",
+          "href": "https://api.spotify.com/v1/artists/Pl1F8HkmSZmxVMPAvhFjKs",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/Pl1F8HkmSZmxVMPAvhFjKs"
+          }
+        }
+      ],
+      "album": {
+        "id": "WyzCKHG2kOZApHvceTdnjO",
+        "name": "After Hours",
+        "type": "album",
+        "uri": "spotify:album:WyzCKHG2kOZApHvceTdnjO",
+        "href": "https://api.spotify.com/v1/albums/WyzCKHG2kOZApHvceTdnjO",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/WyzCKHG2kOZApHvceTdnjO"
+        },
+        "album_type": "album",
+        "release_date": "2020-03-20",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "Pl1F8HkmSZmxVMPAvhFjKs",
+            "name": "The Weeknd",
+            "type": "artist",
+            "uri": "spotify:artist:Pl1F8HkmSZmxVMPAvhFjKs",
+            "href": "https://api.spotify.com/v1/artists/Pl1F8HkmSZmxVMPAvhFjKs",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/Pl1F8HkmSZmxVMPAvhFjKs"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/fd00ebd6d30d7253f813dba3bb1c66a9/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 200000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "USUG11904206"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-09T12:00:00Z",
+    "track": {
+      "id": "zViUt73eyNhe0LUaWQwG6y",
+      "name": "Balance ton quoi",
+      "type": "track",
+      "uri": "spotify:track:zViUt73eyNhe0LUaWQwG6y",
+      "href": "https://api.spotify.com/v1/tracks/zViUt73eyNhe0LUaWQwG6y",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/zViUt73eyNhe0LUaWQwG6y"
+      },
+      "artists": [
+        {
+          "id": "Kwh8u8beoyYqZYbEcMF401",
+          "name": "Angèle",
+          "type": "artist",
+          "uri": "spotify:artist:Kwh8u8beoyYqZYbEcMF401",
+          "href": "https://api.spotify.com/v1/artists/Kwh8u8beoyYqZYbEcMF401",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/Kwh8u8beoyYqZYbEcMF401"
+          }
+        }
+      ],
+      "album": {
+        "id": "ECCqX13AboMPuIepno8GGH",
+        "name": "Brol",
+        "type": "album",
+        "uri": "spotify:album:ECCqX13AboMPuIepno8GGH",
+        "href": "https://api.spotify.com/v1/albums/ECCqX13AboMPuIepno8GGH",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/ECCqX13AboMPuIepno8GGH"
+        },
+        "album_type": "album",
+        "release_date": "2018-10-06",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "Kwh8u8beoyYqZYbEcMF401",
+            "name": "Angèle",
+            "type": "artist",
+            "uri": "spotify:artist:Kwh8u8beoyYqZYbEcMF401",
+            "href": "https://api.spotify.com/v1/artists/Kwh8u8beoyYqZYbEcMF401",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/Kwh8u8beoyYqZYbEcMF401"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/4a2360324af313f73b56fd1f7faaac88/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 189000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "BE8HB1800006"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-10T12:00:00Z",
+    "track": {
+      "id": "J2sWlnccc6H9bCZUSCyugP",
+      "name": "Dancing Queen",
+      "type": "track",
+      "uri": "spotify:track:J2sWlnccc6H9bCZUSCyugP",
+      "href": "https://api.spotify.com/v1/tracks/J2sWlnccc6H9bCZUSCyugP",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/J2sWlnccc6H9bCZUSCyugP"
+      },
+      "artists": [
+        {
+          "id": "CmsQaH0sTEWqXFWNxCBiPU",
+          "name": "ABBA",
+          "type": "artist",
+          "uri": "spotify:artist:CmsQaH0sTEWqXFWNxCBiPU",
+          "href": "https://api.spotify.com/v1/artists/CmsQaH0sTEWqXFWNxCBiPU",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/CmsQaH0sTEWqXFWNxCBiPU"
+          }
+        }
+      ],
+      "album": {
+        "id": "fEE5h17CQTyDz5Fe9qafhh",
+        "name": "ABBA Gold",
+        "type": "album",
+        "uri": "spotify:album:fEE5h17CQTyDz5Fe9qafhh",
+        "href": "https://api.spotify.com/v1/albums/fEE5h17CQTyDz5Fe9qafhh",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/fEE5h17CQTyDz5Fe9qafhh"
+        },
+        "album_type": "album",
+        "release_date": "2008-06-02",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "CmsQaH0sTEWqXFWNxCBiPU",
+            "name": "ABBA",
+            "type": "artist",
+            "uri": "spotify:artist:CmsQaH0sTEWqXFWNxCBiPU",
+            "href": "https://api.spotify.com/v1/artists/CmsQaH0sTEWqXFWNxCBiPU",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/CmsQaH0sTEWqXFWNxCBiPU"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/b8b70d474b7a8f27799e0d665e9b737e/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 231000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "SEAYD7601020"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-11T12:00:00Z",
+    "track": {
+      "id": "jDWAk58yaUgnuSouH9XAnJ",
+      "name": "Viva La Vida",
+      "type": "track",
+      "uri": "spotify:track:jDWAk58yaUgnuSouH9XAnJ",
+      "href": "https://api.spotify.com/v1/tracks/jDWAk58yaUgnuSouH9XAnJ",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/jDWAk58yaUgnuSouH9XAnJ"
+      },
+      "artists": [
+        {
+          "id": "IxBLpaAOPThJpIJPXu8ZiU",
+          "name": "Coldplay",
+          "type": "artist",
+          "uri": "spotify:artist:IxBLpaAOPThJpIJPXu8ZiU",
+          "href": "https://api.spotify.com/v1/artists/IxBLpaAOPThJpIJPXu8ZiU",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/IxBLpaAOPThJpIJPXu8ZiU"
+          }
+        }
+      ],
+      "album": {
+        "id": "F26MOJ5PTZ9JPxqehC2s0f",
+        "name": "Viva La Vida or Death and All His Friends",
+        "type": "album",
+        "uri": "spotify:album:F26MOJ5PTZ9JPxqehC2s0f",
+        "href": "https://api.spotify.com/v1/albums/F26MOJ5PTZ9JPxqehC2s0f",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/F26MOJ5PTZ9JPxqehC2s0f"
+        },
+        "album_type": "album",
+        "release_date": "2008-06-06",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "IxBLpaAOPThJpIJPXu8ZiU",
+            "name": "Coldplay",
+            "type": "artist",
+            "uri": "spotify:artist:IxBLpaAOPThJpIJPXu8ZiU",
+            "href": "https://api.spotify.com/v1/artists/IxBLpaAOPThJpIJPXu8ZiU",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/IxBLpaAOPThJpIJPXu8ZiU"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/eede3cd0dc3a5a87c7a5b1085b022e2d/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 242000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "GBAYE0800265"
+      }
+    }
+  },
+  {
+    "added_at": "2026-11-12T12:00:00Z",
+    "track": {
+      "id": "F47ucYVqnetmx5NaNejj9S",
+      "name": "Rendez-vous avec toi",
+      "type": "track",
+      "uri": "spotify:track:F47ucYVqnetmx5NaNejj9S",
+      "href": "https://api.spotify.com/v1/tracks/F47ucYVqnetmx5NaNejj9S",
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/F47ucYVqnetmx5NaNejj9S"
+      },
+      "artists": [
+        {
+          "id": "L66pGTvndYT5Dyx2pdzrgH",
+          "name": "Christine and the Queens",
+          "type": "artist",
+          "uri": "spotify:artist:L66pGTvndYT5Dyx2pdzrgH",
+          "href": "https://api.spotify.com/v1/artists/L66pGTvndYT5Dyx2pdzrgH",
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/L66pGTvndYT5Dyx2pdzrgH"
+          }
+        }
+      ],
+      "album": {
+        "id": "2IvnRJ5KBnFPo2BfWBljyW",
+        "name": "Rendez-vous avec toi / Rendez-vous in your arms",
+        "type": "album",
+        "uri": "spotify:album:2IvnRJ5KBnFPo2BfWBljyW",
+        "href": "https://api.spotify.com/v1/albums/2IvnRJ5KBnFPo2BfWBljyW",
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/2IvnRJ5KBnFPo2BfWBljyW"
+        },
+        "album_type": "album",
+        "release_date": "2026-11-04",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "artists": [
+          {
+            "id": "L66pGTvndYT5Dyx2pdzrgH",
+            "name": "Christine and the Queens",
+            "type": "artist",
+            "uri": "spotify:artist:L66pGTvndYT5Dyx2pdzrgH",
+            "href": "https://api.spotify.com/v1/artists/L66pGTvndYT5Dyx2pdzrgH",
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/L66pGTvndYT5Dyx2pdzrgH"
+            }
+          }
+        ],
+        "images": [
+          {
+            "url": "https://cdn-images.dzcdn.net/images/cover/54aab1b958d0f5a62fdde8c88cec83f3/1000x1000-000000-80-0-0.jpg",
+            "width": 1000,
+            "height": 1000
+          }
+        ]
+      },
+      "duration_ms": 252000,
+      "explicit": false,
+      "popularity": 80,
+      "disc_number": 1,
+      "track_number": 1,
+      "is_local": false,
+      "external_ids": {
+        "isrc": "FR6P12603260"
+      }
+    }
+  }
+]
