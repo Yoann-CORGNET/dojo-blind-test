@@ -1,0 +1,2 @@
+
+export type PagingArtistObject = Record<string, unknown>;

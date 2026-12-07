@@ -1,0 +1,2 @@
+
+export type PagingSimplifiedAlbumObject = Record<string, unknown>;

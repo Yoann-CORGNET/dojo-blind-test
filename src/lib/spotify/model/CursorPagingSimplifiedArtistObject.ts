@@ -1,0 +1,2 @@
+
+export type CursorPagingSimplifiedArtistObject = Record<string, unknown>;

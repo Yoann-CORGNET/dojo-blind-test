@@ -1,0 +1,2 @@
+
+export type EpisodeObject = Record<string, unknown>;

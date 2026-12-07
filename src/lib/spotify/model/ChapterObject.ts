@@ -1,0 +1,2 @@
+
+export type ChapterObject = Record<string, unknown>;

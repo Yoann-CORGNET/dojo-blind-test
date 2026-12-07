@@ -1,0 +1,2 @@
+
+export type PagingSimplifiedShowObject = Record<string, unknown>;

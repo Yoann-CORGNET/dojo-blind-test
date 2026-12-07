@@ -1,0 +1,2 @@
+
+export type PagingSimplifiedChapterObject = Record<string, unknown>;

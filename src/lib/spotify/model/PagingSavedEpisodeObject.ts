@@ -1,0 +1,2 @@
+
+export type PagingSavedEpisodeObject = Record<string, unknown>;

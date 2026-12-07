@@ -1,0 +1,2 @@
+
+export type PagingSimplifiedAudiobookObject = Record<string, unknown>;

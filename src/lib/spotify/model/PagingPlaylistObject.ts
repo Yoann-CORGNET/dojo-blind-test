@@ -1,0 +1,2 @@
+
+export type PagingPlaylistObject = Record<string, unknown>;

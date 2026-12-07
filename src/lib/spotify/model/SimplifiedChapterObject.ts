@@ -1,0 +1,2 @@
+
+export type SimplifiedChapterObject = Record<string, unknown>;
