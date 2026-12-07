@@ -1,2 +1,3 @@
+import { ChapterBase } from "./ChapterBase"
 
-export type SimplifiedChapterObject = Record<string, unknown>;
+export type SimplifiedChapterObject = ChapterBase;

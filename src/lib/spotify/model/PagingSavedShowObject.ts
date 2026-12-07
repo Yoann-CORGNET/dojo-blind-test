@@ -1,2 +1,6 @@
+import { SavedShowObject } from "./SavedShowObject"
+import { PagingObject } from "./PagingObject"
 
-export type PagingSavedShowObject = Record<string, unknown>;
+export type PagingSavedShowObject = PagingObject & {
+	items ?: SavedShowObject[];
+};

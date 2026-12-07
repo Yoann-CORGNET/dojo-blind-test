@@ -1,2 +1,6 @@
+import { ArtistObject } from "./ArtistObject"
+import { CursorPagingObject } from "./CursorPagingObject"
 
-export type CursorPagingSimplifiedArtistObject = Record<string, unknown>;
+export type CursorPagingSimplifiedArtistObject = CursorPagingObject & {
+	items ?: ArtistObject[];
+};

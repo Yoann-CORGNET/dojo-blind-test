@@ -1,8 +1,8 @@
-import { Key } from "./Key"
 import { Loudness } from "./Loudness"
+import { Key } from "./Key"
+import { TimeSignature } from "./TimeSignature"
 import { Mode } from "./Mode"
 import { Tempo } from "./Tempo"
-import { TimeSignature } from "./TimeSignature"
 
 export type AudioFeaturesObject = {
 	acousticness ?: number;
@@ -20,7 +20,7 @@ export type AudioFeaturesObject = {
 	tempo ?: Tempo;
 	time_signature ?: TimeSignature;
 	track_href ?: string;
-	type ?: string;
+	type ?: "audio_features";
 	uri ?: string;
 	valence ?: number;
 };

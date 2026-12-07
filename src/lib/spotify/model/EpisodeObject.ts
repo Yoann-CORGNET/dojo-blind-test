@@ -1,2 +1,6 @@
+import { EpisodeBase } from "./EpisodeBase"
+import { SimplifiedShowObject } from "./SimplifiedShowObject"
 
-export type EpisodeObject = Record<string, unknown>;
+export type EpisodeObject = EpisodeBase & {
+	show : SimplifiedShowObject;
+};

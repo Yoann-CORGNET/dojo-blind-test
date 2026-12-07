@@ -1,2 +1,6 @@
+import { SimplifiedChapterObject } from "./SimplifiedChapterObject"
+import { PagingObject } from "./PagingObject"
 
-export type PagingSimplifiedChapterObject = Record<string, unknown>;
+export type PagingSimplifiedChapterObject = PagingObject & {
+	items ?: SimplifiedChapterObject[];
+};

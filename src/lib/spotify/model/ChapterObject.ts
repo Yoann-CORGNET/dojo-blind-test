@@ -1,2 +1,6 @@
+import { ChapterBase } from "./ChapterBase"
+import { SimplifiedAudiobookObject } from "./SimplifiedAudiobookObject"
 
-export type ChapterObject = Record<string, unknown>;
+export type ChapterObject = ChapterBase & {
+	audiobook : SimplifiedAudiobookObject;
+};

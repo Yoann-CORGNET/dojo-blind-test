@@ -1,13 +1,18 @@
+import { EpisodeObject } from "./EpisodeObject"
+import { DeviceObject } from "./DeviceObject"
+import { ContextObject } from "./ContextObject"
+import { TrackObject } from "./TrackObject"
+import { DisallowsObject } from "./DisallowsObject"
 
 export type CurrentlyPlayingContextObject = {
-	device ?: ;
+	device ?: DeviceObject;
 	repeat_state ?: string;
 	shuffle_state ?: boolean;
-	context ?: ;
+	context ?: ContextObject;
 	timestamp ?: number;
 	progress_ms ?: number;
 	is_playing ?: boolean;
-	item ?: ;
+	item ?: TrackObject | EpisodeObject;
 	currently_playing_type ?: string;
-	actions ?: ;
+	actions ?: DisallowsObject;
 };

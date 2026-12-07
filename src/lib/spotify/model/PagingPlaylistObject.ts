@@ -1,2 +1,6 @@
+import { SimplifiedPlaylistObject } from "./SimplifiedPlaylistObject"
+import { PagingObject } from "./PagingObject"
 
-export type PagingPlaylistObject = Record<string, unknown>;
+export type PagingPlaylistObject = PagingObject & {
+	items ?: SimplifiedPlaylistObject[];
+};

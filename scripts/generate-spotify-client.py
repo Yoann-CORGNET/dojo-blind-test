@@ -64,8 +64,8 @@ def generate_type(type_name: str, type_schema: SchemaObject) -> None:
 
 
 def get_generated_code(type_name: str, type_schema: SchemaObject) -> str:
-    imports = []
-    types = get_generated_type(type_schema, imports)
+    imports = set()
+    types = get_schema_type(type_schema, imports)
 
     generated = ""
 
@@ -74,7 +74,7 @@ def get_generated_code(type_name: str, type_schema: SchemaObject) -> str:
     return generated + f"\nexport type {type_name} = {types};"
 
 
-def get_generated_type(type_schema: SchemaObject, imports: list) -> str:
+def get_generated_type(type_schema: SchemaObject, imports: set) -> str:
     global INDENT_DEPTH
     schema_type = type_schema.get("type")
 
@@ -86,7 +86,11 @@ def get_generated_type(type_schema: SchemaObject, imports: list) -> str:
         case "boolean":
             return "boolean"
         case "array":
-            return ""
+            item_type = get_schema_type(type_schema.get("items"), imports)
+            # A | B[] would mean A | (B[]): wrap unions before adding []
+            if " | " in item_type or " & " in item_type:
+                item_type = f"({item_type})"
+            return f"{item_type}[]"
         case "object":
             properties = type_schema.get("properties")
             if not properties:
@@ -97,20 +101,32 @@ def get_generated_type(type_schema: SchemaObject, imports: list) -> str:
             obj = "{\n"
             INDENT_DEPTH += 1
             for name, schema in properties.items():
-                obj += f"{'\t' * INDENT_DEPTH}{name} {'?' if name not in required else ''}: {get_property_type(schema, imports)};\n"
+                obj += f"{'\t' * INDENT_DEPTH}{name} {'?' if name not in required else ''}: {get_schema_type(schema, imports)};\n"
             INDENT_DEPTH -= 1
             return obj + "}"
         case _:
             return ""
 
 
-def get_property_type(schema: SchemaObject | ReferenceObject, imports: list) -> str:
+def get_schema_type(schema: SchemaObject | ReferenceObject, imports: set) -> str:
     # A TypedDict cannot be checked with isinstance: test the "$ref" key instead
     if "$ref" in schema:
         # "#/components/schemas/ImageObject" -> "ImageObject"
         _type = schema["$ref"].split("/")[-1]
-        imports.append(_type)
+        imports.add(_type)
         return _type
+    if one_of := schema.get("oneOf"):
+        # oneOf: [A, B] -> A | B
+        return " | ".join(get_schema_type(s, imports) for s in one_of)
+    if all_of := schema.get("allOf"):
+        # allOf: [A, B] -> A & B
+        members = [get_schema_type(s, imports) for s in all_of]
+        # & binds tighter than |: wrap unions so A & (B | C) keeps its meaning
+        return " & ".join(f"({m})" if " | " in m else m for m in members)
+    if enum := schema.get("enum"):
+        # enum: ["track", "episode"] -> "track" | "episode"
+        # json.dumps quotes strings and leaves numbers as is, like TS literals
+        return " | ".join(json.dumps(value) for value in enum)
     return get_generated_type(schema, imports)
 
 

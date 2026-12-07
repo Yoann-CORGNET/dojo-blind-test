@@ -1,2 +1,3 @@
+import { EpisodeBase } from "./EpisodeBase"
 
-export type SimplifiedEpisodeObject = Record<string, unknown>;
+export type SimplifiedEpisodeObject = EpisodeBase;

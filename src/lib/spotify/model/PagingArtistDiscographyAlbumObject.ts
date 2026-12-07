@@ -1,2 +1,6 @@
+import { PagingObject } from "./PagingObject"
+import { ArtistDiscographyAlbumObject } from "./ArtistDiscographyAlbumObject"
 
-export type PagingArtistDiscographyAlbumObject = Record<string, unknown>;
+export type PagingArtistDiscographyAlbumObject = PagingObject & {
+	items ?: ArtistDiscographyAlbumObject[];
+};

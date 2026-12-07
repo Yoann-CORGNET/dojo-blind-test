@@ -1,2 +1,6 @@
+import { TrackObject } from "./TrackObject"
+import { PagingObject } from "./PagingObject"
 
-export type PagingTrackObject = Record<string, unknown>;
+export type PagingTrackObject = PagingObject & {
+	items ?: TrackObject[];
+};

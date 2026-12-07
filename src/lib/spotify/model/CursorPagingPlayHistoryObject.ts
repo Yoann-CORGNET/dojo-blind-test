@@ -1,2 +1,6 @@
+import { PlayHistoryObject } from "./PlayHistoryObject"
+import { CursorPagingObject } from "./CursorPagingObject"
 
-export type CursorPagingPlayHistoryObject = Record<string, unknown>;
+export type CursorPagingPlayHistoryObject = CursorPagingObject & {
+	items ?: PlayHistoryObject[];
+};
